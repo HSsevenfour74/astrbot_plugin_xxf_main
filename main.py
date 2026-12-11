@@ -100,7 +100,7 @@ class MyPlugin(Star):
                 for rank, (uid, name, count) in enumerate(rows, 1)
             )
             if not rows:
-                lines.append("今天还没有群友发送特定消息。")
+                lines.append("今天还没有群友撸管。")
             event.stop_event()
             yield event.plain_result("\n".join(lines))
     
